@@ -1,0 +1,8 @@
+.env
+venv/
+about/
+Email_Agent_with_Tools.py
+Single_SDK_Agent.py
+__pycache__/
+.ipynb_checkpoints
+
